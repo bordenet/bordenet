@@ -4,7 +4,7 @@ Engineering leader at Microsoft, Amazon, Warner Bros. Discovery (iStreamPlanet),
 
 I help build AI-native products, reliable platforms, and the engineering organizations that run them, and I still write code.
 
-- **AI-native products:** conversational voice AI in production; earlier, moved Telepathy.ai from a six-year proprietary AI stack to commercial LLMs; [superpowers-plus](https://github.com/bordenet/superpowers-plus) for AI coding agents.
+- **AI-native products:** conversational voice AI in production; earlier, moved Telepathy.ai from a six-year proprietary AI stack to commercial LLMs; [superpowers-plus](https://github.com/bordenet/superpowers-plus) and [spindle](https://github.com/bordenet/spindle) for AI coding agents.
 - **Reliability at scale:** 99.99% uptime for live national sports broadcasts, ~90% to 99.9% uptime through a cloud migration, and outages down ~60% in a regulated fintech.
 - **Engineering organizations:** led organizations of 35 to 220 engineers, including distributed teams in Singapore and Zurich. How I run them: [Engineering Culture](https://github.com/bordenet/Engineering_Culture).
 
@@ -41,6 +41,10 @@ Writing about engineering leadership and building AI-assisted development tools.
 ### superpowers-plus
 
 **[superpowers-plus](https://github.com/bordenet/superpowers-plus)** - 124 skills that make AI coding assistants follow engineering practices they would otherwise skip (root-cause debugging, design alternatives, parallel code review, verification), backed by lifecycle hooks and git commit gates that run outside the model. Full support for Claude Code and Augment Code; skills for Codex, OpenCode, and MCP clients. Extends [obra/superpowers](https://github.com/obra/superpowers). This is where nearly all of my open-source development time goes.
+
+### spindle
+
+**[spindle](https://github.com/bordenet/spindle)** - Offline consolidation for AI coding-agent memory (sleep-time "dreaming"). Reviews local transcripts for tasks that did not succeed on the first try and proposes reviewable diffs to memories, rules, and skills. Milestone M0 is the scaffold: CLI, `spindle doctor`, adapters, and docs. Companion to superpowers-plus.
 
 ### More AI Tooling
 
