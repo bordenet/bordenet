@@ -4,7 +4,7 @@ Engineering leader at Microsoft, Amazon, Warner Bros. Discovery (iStreamPlanet),
 
 I help build AI-native products, reliable platforms, and the engineering organizations that run them, and I still write code.
 
-- **AI-native products:** conversational voice AI in production; earlier, moved Telepathy.ai from a six-year proprietary AI stack to commercial LLMs; [superpowers-plus](https://github.com/bordenet/superpowers-plus) and [spindle](https://github.com/bordenet/spindle) for AI coding agents.
+- **AI-native products:** conversational voice AI in production; earlier, moved Telepathy.ai from a six-year proprietary AI stack to commercial LLMs; [superpowers-plus](https://github.com/bordenet/superpowers-plus), [chief-of-staff](https://github.com/bordenet/chief-of-staff), and [spindle](https://github.com/bordenet/spindle) for AI coding agents.
 - **Reliability at scale:** 99.99% uptime for live national sports broadcasts, ~90% to 99.9% uptime through a cloud migration, and outages down ~60% in a regulated fintech.
 - **Engineering organizations:** led organizations of 35 to 220 engineers, including distributed teams in Singapore and Zurich. How I run them: [Engineering Culture](https://github.com/bordenet/Engineering_Culture).
 
@@ -44,7 +44,11 @@ Writing about engineering leadership and building AI-assisted development tools.
 
 ### spindle
 
-**[spindle](https://github.com/bordenet/spindle)** - Offline consolidation for AI coding-agent memory (sleep-time "dreaming"). Reviews local transcripts for tasks that did not succeed on the first try and proposes reviewable diffs to memories, rules, and skills. Milestone M0 is the scaffold: CLI, `spindle doctor`, adapters, and docs. Companion to superpowers-plus.
+**[spindle](https://github.com/bordenet/spindle)** - Offline consolidation for AI coding-agent memory (sleep-time "dreaming"). Reviews local transcripts for tasks that did not succeed on the first try and proposes reviewable diffs to memories, rules, and skills. Companion to superpowers-plus and chief-of-staff.
+
+### chief-of-staff
+
+**[chief-of-staff](https://github.com/bordenet/chief-of-staff)** - Portable `CoS:` orchestration protocol for AI coding agents. Frontier orchestrator, lesser-model workers, independent QA. Installer stamps a kit into `docs/cos/` the same way golden-agents stamps guidance files; `--upgrade` refreshes portable sections without wiping the project queue.
 
 ### More AI Tooling
 
